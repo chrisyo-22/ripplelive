@@ -1,0 +1,153 @@
+.songDetails {
+    width:90%;
+    margin-left:2.5%;
+    min-height: 200px;
+    margin-bottom:auto;
+    margin-top: 20px;
+}
+
+.songCard {
+    background-color: color-mix(in srgb, var(--background-end-rgb) 70%, transparent) !important;
+    border: 1px solid color-mix(in srgb, var(--button-border-color) 25%, transparent);
+    backdrop-filter: blur(10px);
+}
+
+.cardBody {
+    padding: 16px;
+}
+
+.stack {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.headerRow {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.songMeta {
+    display: flex;
+    flex-direction: column;
+}
+
+.songTitleText {
+    font-weight: 700;
+    color: var(--foreground-text-focus);
+    font-size: 1.125rem;
+    line-height: 1.4;
+}
+
+.songArtistText {
+    opacity: 0.7;
+}
+
+.songInfo{
+    padding-right:10%;
+}
+.songTitle {
+    font-weight: bold;
+    color: #fff;
+}
+
+.songArtist {
+    color: var(--artist-font-color);
+}
+
+.songThumbnail {
+    width: 7vh;
+    height: 7vh;
+    background-color: #eee; /* Placeholder color, replace with actual thumbnail image */
+}
+
+.playerControls {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.progressSlider {
+    width: 100%;
+}
+
+/* Ensure the progress bar is visible even if utility classes are purged */
+.progressSlider [data-slot="track"] {
+    background-color: hsl(var(--heroui-default-500) / 0.35);
+    height: 6px;
+}
+
+.progressSlider [data-slot="filler"] {
+    background-color: hsl(var(--heroui-foreground) / 0.9);
+}
+
+.timeRow {
+    display: flex;
+    justify-content: space-between;
+}
+
+.currentTimeText {
+    font-size: 0.875rem;
+    opacity: 0.9;
+}
+
+.totalTimeText {
+    font-size: 0.875rem;
+    opacity: 0.6;
+}
+
+.controlsRow {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.volumeSection {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 33.3333%;
+}
+
+.volumeIcon {
+    opacity: 0.7;
+}
+
+.volumeSlider {
+    max-width: 100px;
+    min-width: 90px;
+}
+
+/* Ensure the volume slider is visible */
+.volumeSlider [data-slot="track"] {
+    background-color: hsl(var(--heroui-default-500) / 0.35);
+    height: 6px;
+}
+
+.volumeSlider [data-slot="filler"] {
+    background-color: hsl(var(--heroui-foreground) / 0.9);
+}
+
+
+.playSection {
+    display: flex;
+    justify-content: center;
+    width: 33.3333%;
+}
+
+.controlsSpacer {
+    width: 33.3333%;
+}
+
+.playButton {
+    color: var(--foreground-text-focus) !important;
+    background-color: color-mix(in srgb, var(--foreground-text-focus) 10%, transparent) !important;
+}
+
+.playButton:hover {
+    background-color: color-mix(in srgb, var(--foreground-text-focus) 18%, transparent) !important;
+}

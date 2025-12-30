@@ -1,0 +1,17 @@
+.SongComponent{
+    flex-grow: 4; /* This will make the SongComponent take more width compared to the Rank component */
+    width:60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    flex-basis: 0;
+        padding-top: 120px;
+}
+
+@media (max-width: 900px) {
+    .SongComponent{
+        width: 100%;
+        padding-top: 0;
+    }
+}

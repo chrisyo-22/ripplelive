@@ -1,0 +1,145 @@
+.shootingStarContainer{
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    background: url("./bg2.jpg");
+    
+    background-color:black;
+    background-size: cover;
+    background-position: center;
+    z-index:-10;
+    pointer-events: none;
+}
+
+@keyframes animateBg{
+    0%,100%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.2);
+    }
+}
+.shootingStar{
+    position: absolute;
+    top:50%;
+    left:50%;
+    width: 4px;
+    height: 4px;
+    background: #fff;
+    border-radius: 50%;
+
+    /* adds the glow */
+    box-shadow: 0 0 0 4px rgba(255,255,255,0.1),0 0 0 8px rgba(255,255,255,0.1),0 0 20px rgba(255,255,255,0.1);
+    
+    
+    animation: animate 3s linear infinite;
+    z-index:2;
+}
+/* this adds the trailing tail of the stars */
+.shootingStar::before{
+    /* you need content to make the pseudo elements appear */
+    content:'';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 300px;
+    height: 1px;
+    background: linear-gradient(90deg,#fff,transparent);
+}
+
+/* this animates the shooting stars, the rotation is for the degree the stars comes down at
+ and to make the translate easier to do, */ 
+@keyframes animate
+{
+    0%
+    {
+        transform: rotate(315deg) translateX(0);
+        opacity: 1;
+    }
+
+    /*reducing opacity after the star has travelled 70% of its path*/
+    70%
+    {
+        opacity: 1;
+    }
+    /*the start should completely fadeout after travelling its entire path */
+    100%
+    {
+        transform: rotate(315deg) translateX(-1000px);
+        opacity: 0;
+    }
+}
+
+/* the below sets the starting location of each star and allows them
+ to move in from different location of the edge */
+.shootingOne{
+    top: 0;
+    right: 0;
+    left: initial;
+    animation-delay: 0s;
+    animation-duration: 1s;
+}
+.shootingTwo{
+    top: 0;
+    right: 80px;
+    left: initial;
+    animation-delay: 0.2s;
+    animation-duration: 3s;
+}
+.shootingThree{
+    top: 80;
+    right: 0px;
+    left: initial;
+    animation-delay: 0.4s;
+    animation-duration: 2s;
+}
+.shootingFour{
+    top: 0;
+    right: 180px;
+    left: initial;
+    animation-delay: 0.6s;
+    animation-duration: 1.5s;
+}
+.shootingFive{
+    top: 0;
+    right: 400px;
+    left: initial;
+    animation-delay: 0.8s;
+    animation-duration: 2.5s;
+}
+.shootingSix{
+    top: 0;
+    right: 600px;
+    left: initial;
+    animation-delay: 1s;
+    animation-duration: 3s;
+}
+.shootingSeven{
+    top: 300px;
+    right: 0px;
+    left: initial;
+    animation-delay: 1.2s;
+    animation-duration: 1.75s;
+}
+.shootingEight{
+    top: 0px;
+    right: 700px;
+    left: initial;
+    animation-delay: 1.4s;
+    animation-duration: 1.25s;
+}
+.shootingNine{
+    top: 0px;
+    right: 1000px;
+    left: initial;
+    animation-delay: 0.75s;
+    animation-duration: 2.25s;
+}
+.shootingTen{
+    top: 0px;
+    right: 450px;
+    left: initial;
+    animation-delay: 2.75s;
+    animation-duration: 2.75s;
+}

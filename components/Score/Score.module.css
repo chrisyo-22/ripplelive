@@ -1,0 +1,19 @@
+.scoreContainer {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.scoreLabel {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.scoreValue {
+    font-size: 24px;
+    color: var(--button-color); /* You can adjust this color as per your design preference */
+    border: 1px solid var(--input-field-color);
+    padding: 5px 10px;
+}

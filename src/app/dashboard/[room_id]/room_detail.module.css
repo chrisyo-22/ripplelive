@@ -1,0 +1,94 @@
+.container {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    background-color: transparent;
+    overflow: auto; /* Allows for scrolling if content exceeds the viewport */
+}
+
+.main_content {
+    display: flex;
+    justify-content: space-between;
+    background-color: transparent;
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.side_container{
+    margin-top:120px;
+    width:22%;
+    display: flex;
+    flex-direction: column;
+    margin-right:2%;
+    gap: 10px;
+}
+
+.SongComponent {
+    flex-grow: 4; /* This will make the SongComponent take more width compared to the Rank component */
+    width:70%;
+    height: 100%;
+    flex-basis: 0;
+}
+
+.camera {
+    display: flex;
+    justify-content: space-between;
+    position: absolute; /* Assuming you want it to be out of the normal document flow */
+    top: 0;
+    left: 0;
+    right: 0; /* Added to stretch across the top */
+    margin: 20px;
+    z-index: 10;
+  }
+
+@media (max-width: 900px) {
+    .main_content {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .camera {
+        position: relative;
+        margin: 0;
+        width: 100%;
+    }
+
+    .cameraColumn {
+        width: 100%;
+        flex-direction: row;
+        gap: 12px;
+        overflow-x: auto;
+    }
+
+    .SongComponent {
+        width: 100%;
+        height: auto;
+    }
+
+    .side_container{
+        margin-top: 0;
+        width: 100%;
+        margin-right: 0;
+    }
+}
+
+  .cameraColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* This will create space between your Camera components */
+    width: 200px; /* Or any other width you desire */
+  }
+
+.videoHidden{
+    visibility: hidden;
+    position: absolute;
+}

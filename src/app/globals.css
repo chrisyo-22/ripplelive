@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  height:100vh;
+  --background-start-rgb: #d6dbdc;
+  --background-end-rgb: #dddddd;
+
+  --button-border-color: #ffffff;
+
+  --button-color: #0070f3;
+  --input-field-color: #cccccc;
+
+  --lyrics-container-color:#525050;
+
+  --foreground-text-focus: #eee;
+  --button-text-color: #eee;
+  --foreground-rgb: #000000;
+  --artist-font-color: #777;
+  --text-shadow-color:#2d3E4E;
+
+  --primary:#fac140;
+  --secondary:#6667ab;
+}
+
+.dark{
+  --background-start-rgb: #2d3E4E;
+  --background-end-rgb: #12191f;
+
+  --button-border-color: #ffffff;
+
+  --button-color: #E09E50;
+  --input-field-color: #3b5167;
+
+  --lyrics-container-color:#525050;
+
+  --foreground-text-focus: #fff;
+  --button-text-color: #111;
+  --foreground-rgb: #2d3E4E;
+  --artist-font-color: #8CBDB9;
+  --text-shadow-color:#3b5167;
+  
+  color: var(--foreground-text-focus);
+
+  /*
+    #E8ECEB
+    #E09E50
+    #8CBDB9
+    #2d3E4E
+  */
+  overflow:hidden;
+}
+
+/*
+  Disable the focus highlight for HeroUI inputs only.
+  - Removes the inner outline on the native <input>/<textarea>
+  - Prevents the outer input wrapper border color from changing on focus
+*/
+[data-slot="input"]:is(input, textarea):focus{
+  outline: none !important;
+  box-shadow: none !important;
+}
+
